@@ -1,0 +1,12 @@
+node_modules/
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+build/
+dist/
+.env*
+!.env.example
+*.log
+*.pyc
+police_reports_with_time.csv
